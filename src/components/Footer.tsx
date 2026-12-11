@@ -14,8 +14,11 @@ export default function Footer() {
         {site.linkedin && (
           <a className="btn" href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
         )}
-        {site.resume && (
-          <a className="btn" href={site.resume} target="_blank" rel="noreferrer">Resume ↗</a>
+        {site.sweresume && (
+          <a className="btn" href={site.sweresume} target="_blank" rel="noreferrer">Software Resume ↗</a>
+        )}
+        {site.airesume && (
+          <a className="btn" href={site.airesume} target="_blank" rel="noreferrer">AI/ML Resume ↗</a>
         )}
       </div>
       {site.email && <p className="mail">{site.email}</p>}
