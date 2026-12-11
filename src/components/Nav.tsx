@@ -20,8 +20,11 @@ export default function Nav() {
           {site.linkedin && (
             <li><a href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a></li>
           )}
-          {site.resume && (
-            <li><a href={site.resume} target="_blank" rel="noreferrer">Resume ↗</a></li>
+          {site.sweresume && (
+            <li><a href={site.sweresume} target="_blank" rel="noreferrer">SWE Resume ↗</a></li>
+          )}
+          {site.airesume && (
+            <li><a href={site.airesume} target="_blank" rel="noreferrer">AI/ML Resume ↗</a></li>
           )}
         </ul>
         <button
