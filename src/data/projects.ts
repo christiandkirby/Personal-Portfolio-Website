@@ -21,7 +21,7 @@ export const projects: Project[] = [
     summary: "A full-stack tracker for Duke students’ meals, nutrition and food-point spending.",
     stack: ["React", "Express", "PostgreSQL", "Supabase", "Vercel"],
     github: "https://github.com/AFJava/dupoints-macros",
-    live: "", // TODO: your Vercel URL for DukeMeals
+    live: "https://dukemeals.vercel.app/",
     shot: "app",
     problem:
       "Duke students pay for dining with food points, but there’s no simple way to see how fast those points are going or what the meals add up to nutritionally.",
